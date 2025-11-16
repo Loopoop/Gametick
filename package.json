@@ -1,0 +1,17 @@
+{
+  "name": "appser",
+  "version": "1.0.0",
+  "description": "created by joe",
+  "main": "appa.js",
+  "scripts": {
+    "start": "node appa.js"
+  },
+  "keywords": [],
+  "author": "joe",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  }
+}

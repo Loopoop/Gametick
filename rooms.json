@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Joe_ai_room",
+    "timerSeconds": 5,
+    "aiEnabled": true,
+    "aiPlays": "O"
+  }
+]
